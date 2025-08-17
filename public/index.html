@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Primzahl-Rechner</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🔢 Primzahl-Rechner</h1>
+
+      <div class="input-group">
+        <input
+          type="number"
+          id="numberInput"
+          placeholder="Zahl eingeben"
+          min="2"
+          max="1000000"
+        />
+        <button onclick="calculatePrimes()">Berechnen</button>
+      </div>
+
+      <div class="result" id="result">
+        <div class="loading">
+          Geben Sie eine Zahl ein und klicken Sie auf "Berechnen"
+        </div>
+      </div>
+
+      <div class="stats">
+        <p>Berechnet mit Rust + WebAssembly für optimale Performance</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
